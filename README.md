@@ -28,6 +28,7 @@ Conçu avec [Grok Bot](https://grok.com), pour L'ami des bêtes.
 
 ## État d'avancement
 
+- En cours de développement
 - Application Expo testée sur Expo Go (connexion par code e-mail, check-in, rappels sur le téléphone, alertes e-mail aux proches ; essai réel OK le 28/10/2026)
 - Pas encore de testeurs
 - Pas encore sur l'App Store ni sur Google Play
